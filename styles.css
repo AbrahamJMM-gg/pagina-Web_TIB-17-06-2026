@@ -1414,9 +1414,9 @@ iframe { display: block; }
 .vtab {
   padding: .65rem 2rem;
   background: transparent;
-  border: 1.5px solid var(--glass-b);
+  border: 1.5px solid var(--c4);
   border-radius: 100px;
-  color: var(--text-muted); 
+  color: var(--c4); 
   font-family: var(--font-head);
   font-size: .8rem;
   letter-spacing: .1em;
